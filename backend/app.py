@@ -9,7 +9,7 @@ app = Flask(__name__)
 CORS(app)
 
 # PASTE YOUR COPIED GEMINI API KEY HERE
-genai.configure(api_key="AQ.Ab8RN6ID0I1ueUKJZchj7LFSAQki7OJmrKkZ9V-YV8TBPI9dcg")
+genai.configure(api_key="")
 
 @app.route("/upload", methods=["POST"])
 def upload_pdf():
